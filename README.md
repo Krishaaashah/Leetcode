@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Krishaaashah/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Krishaaashah/Leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Krishaaashah/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2683-neighboring-bitwise-xor](https://github.com/Krishaaashah/Leetcode/tree/master/2683-neighboring-bitwise-xor) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Krishaaashah/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Krishaaashah/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Krishaaashah/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Krishaaashah/Leetcode/tree/master/0136-single-number) |
 | [0389-find-the-difference](https://github.com/Krishaaashah/Leetcode/tree/master/0389-find-the-difference) |
+| [2683-neighboring-bitwise-xor](https://github.com/Krishaaashah/Leetcode/tree/master/2683-neighboring-bitwise-xor) |
 ## Sliding Window
 |  |
 | ------- |
